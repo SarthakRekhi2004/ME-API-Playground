@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sarthak Rekhi - Portfolio</title>
+    <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <nav class="nav">
+                <div class="nav-brand">SR</div>
+                <div class="nav-links">
+                    <a href="/" class="nav-link active">Home</a>
+                    <a href="/skills" class="nav-link">Skills</a>
+                    <a href="/projects" class="nav-link">Projects</a>
+                    <a href="/experience" class="nav-link">Experience</a>
+                </div>
+            </nav>
+        </header>
+
+        <main class="main-content">
+            <div class="hero-section">
+                <div class="profile-content">
+                    <div class="profile-image">
+                        <img
+                            src="/static/images/profile-photo.jpg"
+                            alt="Sarthak Rekhi"
+                            class="avatar-img"
+                            id="profile-image"
+                            onerror="this.style.display='none';document.getElementById('avatar-fallback').style.display='flex';"
+                        />
+                        <div class="avatar" id="avatar-fallback" style="display: none;">SR</div>
+                    </div>
+                    <h1 class="name" id="profile-name">Sarthak Rekhi</h1>
+                    <p class="email" id="profile-email">sarthakrekhi@hotmail.com</p>
+                    <p class="summary" id="profile-summary">
+                        Results-driven Python Developer skilled in backend development, database optimization,
+                        and web application design. Adept at automating workflows, building scalable systems,
+                        and delivering intuitive interfaces using Python, Flask, MySQL, and front-end technologies.
+                        Currently pursuing B.Tech in Information Technology at Manipal University Jaipur with CGPA: 8.24.
+                    </p>
+                </div>
+
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <span>Faridabad</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">📞</span>
+                        <span>+91 96500 18607</span>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon">💼</span>
+                        <a href="https://www.linkedin.com/in/sarthakrekhi" target="_blank" class="linkedin-link">LinkedIn Profile</a>
+                    </div>
+                </div>
+
+                <div class="action-buttons">
+                    <a href="/skills" class="btn btn-primary">
+                        <span class="btn-icon">🛠️</span> View Skills
+                    </a>
+                    <a href="/projects" class="btn btn-secondary">
+                        <span class="btn-icon">💼</span> View Projects
+                    </a>
+                    <a href="/experience" class="btn btn-secondary">
+                        <span class="btn-icon">💼</span> View Experience
+                    </a>
+                    <a href="/download_resume" class="btn btn-primary" download>
+                        <span class="btn-icon">📄</span> Download Resume
+                    </a>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2025 Sarthak Rekhi. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="/static/js/name.js"></script>
+</body>
+</html>
